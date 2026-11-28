@@ -62,7 +62,7 @@ I’m an electronic engineer interested in turning ideas into things that run: d
 <a href="https://github.com/atmarachchige0081"><img src="https://github-readme-stats.vercel.app/api?username=atmarachchige0081&show_icons=true&hide_border=true&rank_icon=github&bg_color=07111F&title_color=54E1C1&icon_color=54E1C1&text_color=D9E7F2" height="170" alt="GitHub statistics for atmarachchige0081" /></a>
 <a href="https://github.com/atmarachchige0081"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atmarachchige0081&layout=compact&hide_border=true&bg_color=07111F&title_color=54E1C1&text_color=D9E7F2" height="170" alt="Most used languages for atmarachchige0081" /></a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=atmarachchige0081&bg_color=07111F&color=D9E7F2&line=54E1C1&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20activity%20%E2%80%94%20atmarachchige0081" width="96%" alt="Contribution activity for atmarachchige0081" />
+<a href="https://github.com/atmarachchige0081"><img src="https://ghchart.rshah.org/54e1c1/atmarachchige0081" width="96%" alt="GitHub contribution calendar for atmarachchige0081" /></a>
 
 <sub>Live cards are provided by third-party services. GitHub calculates contributions using its profile contribution rules; language shares reflect detected repository code, not skill level.</sub>
 
